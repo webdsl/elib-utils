@@ -130,17 +130,6 @@ module elib/elib-utils/datetime
   
   function easterDayOfYear( year : Int ) : Int{
     case(year){
-      2014{ return 110; }
-      2015{ return 95;  }
-      2016{ return 87;  }
-      2017{ return 106; }
-      2018{ return 91;  }
-      2019{ return 111; }
-      2020{ return 103; }
-      2021{ return 94;  }
-      2022{ return 107; }
-      2023{ return 99;  }
-      2024{ return 91;  }
       2025{ return 110; }
       2026{ return 95;  }
       2027{ return 87;  }
@@ -152,6 +141,11 @@ module elib/elib-utils/datetime
       2033{ return 107;  }
       2034{ return 99;  }
       2035{ return 84;  }
+      2036{ return 104; }
+      2037{ return 95;  }
+      2038{ return 115; }
+      2039{ return 100; }
+      2040{ return 92;  }
       default{ return -1; }
     }
   }
