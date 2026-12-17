@@ -7,8 +7,10 @@ Author: Eelco Visser
 
 Contributions: Chris Melman, Elmer van Chastelet
 
-Copyright: 2010-2013 Eelco Visser
+Original copyright: 2010-2013 Eelco Visser
 
-Licence: LGPL
+Copyright holder: Delft University of Technology
+
+Licence: MIT (see LICENSE)
 
 Issues: <http://yellowgrass.org/project/elib>
